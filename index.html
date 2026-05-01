@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tousif Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+  body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(to right, #74ebd5, #9face6);
+  }
+
+  header {
+    text-align: center;
+    padding: 30px;
+    color: white;
+  }
+
+  header img {
+    border: 4px solid white;
+  }
+
+  nav {
+    text-align: center;
+    background: rgba(0,0,0,0.7);
+    padding: 10px;
+  }
+
+  nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+  }
+
+  section {
+    padding: 20px;
+  }
+
+  .card {
+    background: white;
+    padding: 20px;
+    margin: 15px auto;
+    border-radius: 12px;
+    max-width: 600px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  }
+
+  @media (max-width: 600px) {
+  nav a {
+    display: block;
+    margin: 10px;
+  }
+
+  .card {
+    margin: 10px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header id="home">
+  <img src="profile.jpg.jpg" width="120" style="border-radius:50%">  
+  <h1>Hi, I'm Tousif 👋</h1>
+  <p>Future Web Developer</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+<section>
+  <div class="card" id="about">
+    <h2>About Me</h2>
+    <p>I am a beginner learning web development.</p>
+    <p>I am passionate about learning coding and building websites.</p>
+  </div>
+
+  <div class="card" id="skills">
+    <h2>Skills</h2>
+    <p>HTML, CSS (Learning stage)</p>
+  </div>
+
+  <div class="card" id="projects">
+  <h2>Projects</h2>
+
+  <p>🔹 Portfolio Website (this one)</p>
+  <p>🔹 Simple Calculator (coming soon)</p>
+  <p>🔹 College Notes Website (idea)</p>
+
+</div>
+
+  <div class="card" id="contact">
+    <h2>Contact</h2>
+    <p>Email: your@email.com</p>
+    <p>
+  <a href="https://instagram.com/mr___tousif__4756" target="_blank">📸 Instagram</a> |
+  <a href="https://linkedin.com/in/MD Tousif" target="_blank">💼 LinkedIn</a> |
+  <a href="https://github.com/tousif4756@gmail.com" target="_blank">💻 GitHub</a>
+</p>
+    <button onclick="showMessage()">Hire Me</button>
+  </div>
+</section>
+<script>
+function showMessage() {
+  alert("Thanks for visiting my portfolio!");
+}
+</script>
+</body>
+</html>
